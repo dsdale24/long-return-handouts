@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Long Return — Player Handbook</title>
+<style>
+  :root{
+    --bg:#f7f3ea; --ink:#22303a; --muted:#5d6b73;
+    --deep:#16374b; --deep2:#1f4e68; --amber:#b3702a;
+    --panel:#fffdf8; --rule:#e3dccb; --thead:#1f4e68; --good:#2f6b46;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0e161c; --ink:#e4dfd3; --muted:#9aa7ad;
+      --deep:#86c9e6; --deep2:#a6d6ee; --amber:#e2a857;
+      --panel:#16222b; --rule:#28363f; --thead:#16384c; --good:#6fbf8e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    font-size:18px;line-height:1.68}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 64px}
+  header.masthead{background:linear-gradient(160deg,#0c1f2e 0%,#143a4f 55%,#1d5670 100%);
+    color:#f3efe6;padding:56px 22px 46px;text-align:center;border-bottom:3px solid var(--amber)}
+  .kicker{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:#d9b890;margin:0 0 .5em}
+  header.masthead h1{font-size:2.1rem;margin:.1em 0 .25em;font-weight:600}
+  header.masthead .sub{font-style:italic;color:#cfd8dc;margin:0;font-size:1.02rem}
+  .docnav{position:sticky;top:0;z-index:5;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+    margin:0 -22px 6px;padding:12px 22px;background:var(--bg);border-bottom:1px solid var(--rule)}
+  .docnav a{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:.82rem;
+    letter-spacing:.04em;text-transform:uppercase;color:var(--deep2);text-decoration:none;
+    border:1px solid var(--rule);border-radius:999px;padding:6px 14px;background:var(--panel)}
+  h1.parthead{font-size:1.95rem;color:var(--deep);text-align:center;margin:1.3em 0 .15em;
+    padding-bottom:.3em;border-bottom:3px solid var(--amber);scroll-margin-top:64px}
+  h2{color:var(--deep);font-size:1.42rem;margin:1.7em 0 .45em;padding-bottom:.16em;
+    border-bottom:2px solid var(--rule);scroll-margin-top:64px}
+  h3{color:var(--deep2);font-size:1.16rem;margin:1.4em 0 .3em}
+  a{color:var(--amber)}
+  strong{font-weight:700}
+  .story{margin:1.5em 0}
+  .story p{margin:0 0 1em}
+  .story p:first-of-type::first-letter{font-size:3.1em;line-height:.78;float:left;
+    padding:.04em .09em 0 0;color:var(--deep);font-weight:600;font-family:Georgia,serif}
+  .partdivider{border:none;border-top:1px solid var(--rule);margin:2.6em 0 0}
+  .note{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--amber);
+    border-radius:10px;padding:14px 18px;color:var(--muted);font-size:.96rem;margin:1.2em 0}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.1em 0}
+  table{border-collapse:collapse;width:100%;font-size:.96rem;background:var(--panel);
+    border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+  thead th{background:var(--thead);color:#f3efe6;font-family:system-ui,sans-serif;font-size:.86rem;letter-spacing:.02em}
+  tbody tr:last-child td{border-bottom:none}
+  dl.fits dt{font-weight:700;color:var(--deep2);margin-top:1.1em}
+  dl.fits dd{margin:.2em 0 0;padding:0}
+  .card{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--amber);
+    border-radius:10px;padding:6px 20px 16px;margin:1.2em 0}
+  ul{padding-left:1.2em} li{margin:.32em 0}
+  .outcomes{list-style:none;padding-left:0}
+  .outcomes li{margin:.6em 0;padding-left:1.1em;position:relative}
+  .outcomes li::before{content:"▸";position:absolute;left:0;color:var(--amber)}
+  .yes{color:var(--good);font-weight:700}
+  .no{color:var(--amber);font-weight:700}
+  footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--rule);color:var(--muted);font-size:.85rem;text-align:center}
+  @media (max-width:520px){body{font-size:17px}header.masthead h1{font-size:1.7rem}h1.parthead{font-size:1.6rem}}
+  @media print{
+    header.masthead{background:none!important;color:#000;border-bottom:2px solid #000}
+    .kicker{color:#555}header.masthead .sub{color:#333}
+    body{font-size:11pt;background:#fff;color:#000}a{color:#000}
+    .docnav{display:none}.card,table,.note,dl.fits dd{break-inside:avoid}
+    h1.parthead{break-before:page}
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">The Long Return</p>
+  <h1>Player Handbook</h1>
+  <p class="sub">Everything for new players — the guide and the cheat sheet, in one place.</p>
+</header>
+
+<div class="wrap">
+  <nav class="docnav">
+    <a href="#player-guide">Player Guide</a>
+    <a href="#cheat-sheet">Cheat Sheet</a>
+  </nav>
+
+  <!-- ===================== PLAYER GUIDE ===================== -->
+  <h1 class="parthead" id="player-guide">Player Guide</h1>
+
+  <section class="story">
+    <p>Every harbor on the northern coast was built on an older harbor.</p>
+    <p>You could see it if you looked — and most people didn't, because why would you? But the pilings were there, dark stone under the timber, fitted so precisely that three centuries of tide and storm hadn't shifted them. In Valdenmoor, the old district's foundations went down farther than anyone had bothered to dig, and the stonemasons who worked there said the stone got stranger the deeper you went. They said it the way tradesmen say anything inconvenient: once, to each other, and then never again. Everyone had a way of not looking too closely.</p>
+    <p>Ships like the <em>Sable Meridian</em> spent their lives between harbors like these. Tonight she was late for Valdenmoor, three days out, more if the wind didn't hold.</p>
+    <p>Pell was below, still working — tide tables, position fixes. There was a significant gap between where they should be, and where they appeared to be, and he couldn't close it. He'd find the answer. He always did. He'd be there another hour, and he wouldn't find it.</p>
+    <p>Sera was on deck, attending. A plank seam near the bow groaned — a crate she'd known not to ask about, pressing where it shouldn't. Hums and creaks in the rigging. Swells rolling through her hips. The hustle of the water. Stars turning through the dark.</p>
+    <p>Companionable silence.</p>
+    <p>The sails snapped. The deck shifted under her feet. The wind had changed — she needed Pell's best fix, even if he hadn't closed the gap, and the crew on the sheets to adjust their bearing. She crossed to the companionway and stopped. No creak of his bench below, no shuffle of charts. Just Pell, a tightly held breath.</p>
+    <p>She was holding her own.</p>
+    <p>She went to wake the crew.</p>
+  </section>
+
+  <h2>About This Campaign</h2>
+  <p><em>The Long Return</em> is a slow-burn fantasy adventure about a group of people who stumble into something they weren't looking for and can't leave alone.</p>
+  <p>The world is richly developed and worth inhabiting on its own terms — vivid NPCs, layered locations, faction politics, exploration, and the occasional good old-fashioned fight. Beneath the surface, a deeper mystery rewards curiosity and attention. You don't need to engage with it to have a great time. But if you dig, there's always more to find.</p>
+  <p><strong>What to expect:</strong> Unease and fascination alongside quieter scenes of character and connection. A mystery that deepens before it resolves. Moments where retreat is wiser than confrontation, and moments where the most dangerous person in the room is the one who seems the most reasonable.</p>
+  <p><strong>What this campaign rewards:</strong> Paying attention to what people say, what they don't say, and what's slightly wrong about a conversation. Forming theories. Being wrong and adjusting. Engaging with the world — exploring, talking to people, poking at things that seem interesting. Playing your character's inner life, not just their combat stats.</p>
+  <p><strong>A note on tone:</strong> This campaign's tension is psychological — a slow shift in certainty, in the feeling that you understand what's happening around you. We'll do a Session Zero together before play begins to make sure everyone is comfortable with the tone and establish any limits before the story starts.</p>
+
+  <h2>The System: Daggerheart</h2>
+  <p>Daggerheart is a story-forward tabletop RPG designed for collaborative, narrative-first play. You don't need to know the rules before Session Zero — we'll walk through everything together.</p>
+  <p>The short version: every time fate or fortune matters, you roll two twelve-sided dice — one representing <strong>Hope</strong>, one representing <strong>Fear</strong>. The total determines success or failure. Which die rolled higher determines whether a Hope token goes to you or a Fear token goes to the GM. Hope powers your abilities and lets you help each other. Fear lets the GM escalate danger. The two currencies flow back and forth, creating a rhythm of tension and relief that suits this kind of story exceptionally well.</p>
+  <p class="note">New to Daggerheart? The <a href="#cheat-sheet">D&amp;D → Daggerheart Cheat Sheet</a> below translates everything you already know into the new system in about a page.</p>
+
+  <h2>Choosing Your Character</h2>
+  <p>Start with a concept, not a class. Who are you on this ship? What is your relationship to danger, to other people, to the unknown? The class should serve the character, not the other way around.</p>
+
+  <h3>The Nine Classes</h3>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>Class</th><th>Role</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Bard</strong></td><td>Social, inspiration, support — you make everyone better and make enemies uncertain</td></tr>
+      <tr><td><strong>Druid</strong></td><td>Nature magic, shapeshifting — connected to something older than civilization</td></tr>
+      <tr><td><strong>Guardian</strong></td><td>Frontline defender — you put yourself between your companions and harm</td></tr>
+      <tr><td><strong>Ranger</strong></td><td>Hunter, tracker, survivalist — at home in places civilization isn't</td></tr>
+      <tr><td><strong>Rogue</strong></td><td>Stealth, deception, precision — you move through the world sideways</td></tr>
+      <tr><td><strong>Seraph</strong></td><td>Faith-powered, protective — your devotion is both weapon and compass</td></tr>
+      <tr><td><strong>Sorcerer</strong></td><td>Raw instinctual magic — volatile, powerful, hard to predict</td></tr>
+      <tr><td><strong>Warrior</strong></td><td>Pure martial mastery — reliable, powerful, adaptable in combat</td></tr>
+      <tr><td><strong>Wizard</strong></td><td>Learned, methodical magic — you have answers because you've done the reading</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <p>Each class has two subclasses. We'll explore these together at Session Zero.</p>
+
+  <h3>Especially Good Fits</h3>
+  <p>Any class works — but if you want a character that fits this campaign's themes from the first session, start here.</p>
+  <dl class="fits">
+    <dt>Rogue (Syndicate)</dt>
+    <dd>This campaign is built on mystery, misdirection, and information that is always incomplete. The Syndicate Rogue — who moves through the world via networks, favors, and the careful management of what people know — is built for exactly this kind of story. You arrive in a new city and you already know someone. That matters here.</dd>
+    <dt>Wizard (School of Knowledge)</dt>
+    <dd>You've read things. That matters in a campaign where the truth is buried in old texts, competing theories, and records that describe something real through the wrong lens. The School of Knowledge doubles down on recall, research, and collecting tools — you will be the party's best chance at piecing together what's actually happening. You will also be wrong, confidently and specifically, in ways that will eventually matter. That's not a flaw — that's a character arc.</dd>
+    <dt>Bard (Wordsmith)</dt>
+    <dd>This campaign's mysteries live in conversation — what people say, what they don't say, and the space between the two. The Wordsmith reads people, navigates social situations, and provides allies with what they need in the moment. When the party needs to find the angle in a difficult conversation, you're the one who finds it.</dd>
+    <dt>Ranger (Beastbound)</dt>
+    <dd>A tracker and survivalist whose bond with an animal companion adds a relationship the campaign can build on. Your investigation skills are practical — reading a space, following a trail, noticing what's out of place. Your high evasion means you're built for the moments when the smart move is to get out.</dd>
+    <dt>Warrior (Call of the Brave)</dt>
+    <dd>Mechanically straightforward and immediately familiar if you've played martial classes before. The Call of the Brave subclass gains Hope when you roll Fear — the worse things get, the more resources you have. In a campaign where the smart move is sometimes to run, a character who gets braver as the situation deteriorates is interesting to play and invaluable to the party.</dd>
+    <dt>Druid (Warden of Renewal)</dt>
+    <dd>Connected to something older than civilization, attuned to the natural world in ways other characters aren't. Your ability to protect allies and create safe spaces matters in a campaign where the most dangerous places look ordinary. A character who reads the world through a different lens than everyone else will notice things others miss.</dd>
+  </dl>
+
+  <h3>A Note on Balance</h3>
+  <p>This campaign rewards a mix of social, investigative, and martial capability. You don't need to optimize — but a party that can fight, investigate, and persuade will have the best time.</p>
+
+  <h2>Before We Begin</h2>
+  <p>The GM will reach out to meet with each player individually before or after Session Zero. These conversations are where your character starts to come alive — bring whatever you have, from a rough concept to a fully formed person, and we'll build from there.</p>
+  <p>In the meantime, think about the following. No written answers needed — just have them somewhere in your head.</p>
+  <h3>Why are you on this ship?</h3>
+  <p><em>The Sable Meridian</em> is a cargo vessel bound for Valdenmoor. What are you traveling toward? What are you leaving behind?</p>
+  <h3>When things go wrong, what does your character fall back on?</h3>
+  <p>Do they work the problem — take it apart, look for the pattern, figure out the mechanism? Do they trust their gut — act on instinct, read the room, move before they can explain why? Do they go to their people — the relationships, loyalties, and convictions that tell them who they are when everything else is uncertain? There's no right answer. But everyone leans somewhere.</p>
+  <h3>What is your character sure about?</h3>
+  <p>A skill they trust. A belief they don't question. A relationship they'd bet their life on. Not what they hope — what they <em>know</em>. The thing that, if you asked them at three in the morning, they wouldn't hesitate on.</p>
+  <h3>Who or what would make your character act against their own interests?</h3>
+  <p>A person. A cause. A place. Something that overrides good judgment. This is the most important thing to know about a character in a mystery — because the story will find it eventually.</p>
+
+  <hr class="partdivider">
+
+  <!-- ===================== CHEAT SHEET ===================== -->
+  <h1 class="parthead" id="cheat-sheet">D&amp;D → Daggerheart Cheat Sheet</h1>
+  <p class="note">You already know how to play — this is just what's different. You don't need to memorize any of it; we'll walk through everything at Session Zero.</p>
+
+  <h2>The one mindset shift</h2>
+  <p>Daggerheart is <strong>narrative-first</strong>. There's <strong>no initiative order</strong> and no battle grid you're locked to. The "spotlight" passes around the table by what makes sense in the story — you describe what you do, you roll when the outcome's in doubt, and the GM takes over when things go wrong. Fewer rules between you and the fiction. Lean into <em>what your character does</em>, not <em>what's on your turn</em>.</p>
+
+  <h2>The quick translation</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>In D&amp;D…</th><th>In Daggerheart…</th></tr></thead>
+    <tbody>
+      <tr><td>Roll <strong>1d20</strong> + modifier vs DC</td><td>Roll <strong>2d12</strong> — a <strong>Hope die</strong> and a <strong>Fear die</strong> — + trait vs <strong>Difficulty</strong></td></tr>
+      <tr><td>Ability scores 8–20 → a derived modifier</td><td><strong>Six traits</strong>, each already a small modifier. Assign <strong>+2, +1, +1, 0, 0, −1</strong></td></tr>
+      <tr><td>Str / Dex / Con / Int / Wis / Cha</td><td><strong>Agility, Strength, Finesse, Instinct, Presence, Knowledge</strong> (no Constitution — durability is your class)</td></tr>
+      <tr><td>Advantage = roll 2d20, keep highest</td><td><strong>Advantage = +1d6</strong> to your total; <strong>disadvantage = −1d6</strong> (you add/subtract a d6, not reroll)</td></tr>
+      <tr><td><strong>AC</strong> — enemies must beat it</td><td><strong>Evasion</strong> — same idea, the number enemies must meet or beat</td></tr>
+      <tr><td>One big <strong>HP</strong> pool you subtract from</td><td>A few <strong>HP slots</strong> you <em>mark</em>, 1–3 per hit — plus a second <strong>Stress</strong> track</td></tr>
+      <tr><td>Death saving throws</td><td>A <strong>death move</strong> — you choose how falling plays out</td></tr>
+      <tr><td>A fixed <strong>spell list</strong> by class</td><td><strong>Domain cards</strong> you collect and swap — martial classes have them too</td></tr>
+      <tr><td>Skill proficiencies &amp; backgrounds</td><td><strong>Experiences</strong> — freeform phrases you spend Hope to use</td></tr>
+      <tr><td>Long / short rests</td><td><strong>Downtime moves</strong> at a rest (clear HP/Stress, prep, swap cards)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Reading the dice (the fun part)</h2>
+  <p>Your total is <strong>both dice + trait + any modifiers</strong> vs the Difficulty. Then look at <strong>which die is higher</strong>:</p>
+  <div class="card">
+    <ul class="outcomes">
+      <li><span class="yes">Success with Hope</span> → <em>yes, and</em> — you succeed <strong>and you gain a Hope</strong> token.</li>
+      <li><span class="yes">Success with Fear</span> → <em>yes, but</em> — you succeed, but there's a cost, <strong>and the GM gains Fear</strong>.</li>
+      <li><span class="no">Failure with Hope</span> → <em>no, but</em> — it doesn't work, <strong>but you gain a Hope</strong>.</li>
+      <li><span class="no">Failure with Fear</span> → <em>no, and</em> — it doesn't work and it gets worse, <strong>and the GM gains Fear</strong>.</li>
+    </ul>
+    <p style="margin:.2em 0 0"><strong>Doubles = Critical Success:</strong> automatic success, gain a Hope, <em>and</em> clear a Stress. (Even a low pair crits.)</p>
+  </div>
+  <p>So every roll says two things at once: <em>did it work,</em> and <em>who gained momentum.</em> That back-and-forth is the engine of the game.</p>
+
+  <h2>How damage works (the biggest combat change)</h2>
+  <p>You don't subtract damage from a pool. Each character has three <strong>Damage Thresholds</strong> (Minor / Major / Severe). When you're hit, compare the <strong>total damage</strong> to your thresholds and <strong>mark HP slots</strong>:</p>
+  <div class="card">
+    <ul>
+      <li>Below <strong>Minor</strong> → mark <strong>0 HP</strong> · reach <strong>Minor</strong> → <strong>1 HP</strong> · reach <strong>Major</strong> → <strong>2 HP</strong> · reach <strong>Severe</strong> → <strong>3 HP</strong> &nbsp;<span style="color:var(--muted)">(<em>reach</em> = meet or exceed that threshold)</span></li>
+    </ul>
+    <p>So a big hit costs <em>more slots</em>, not more arithmetic — and you only have a handful of HP (class-dependent, up to 12). Mark your <strong>last HP</strong> and you make a <strong>death move</strong>.</p>
+    <ul>
+      <li><strong>Stress</strong> is a second track (6 slots): fear, exhaustion, strain. Abilities cost Stress to fuel, and some hits make you mark it. Out of Stress → <strong>Vulnerable</strong>; forced to mark Stress with none left → mark <strong>HP</strong> instead.</li>
+      <li><strong>Armor:</strong> mark an <strong>Armor Slot</strong> to knock a hit down one severity (Severe→Major→Minor→none).</li>
+    </ul>
+  </div>
+
+  <h2>Domains &amp; cards (replaces the spell list)</h2>
+  <p>Instead of a class spell list, there are <strong>nine Domains</strong> (Arcana, Blade, Bone, Codex, Grace, Midnight, Sage, Splendor, Valor). <strong>Your class draws from two of them.</strong></p>
+  <ul>
+    <li>You pick <strong>2 Domain cards</strong> at creation and gain more as you level.</li>
+    <li>Up to <strong>5 cards are "active"</strong> in your <strong>loadout</strong>; the rest sit in your <strong>vault</strong> (inactive). You <strong>swap freely at a rest</strong>.</li>
+    <li>Cards can be <strong>abilities</strong> (often non-magical), <strong>spells</strong>, or <strong>grimoires</strong> — so this isn't just a caster thing. A Warrior or Guardian builds a loadout too. Think of it as a small, curated, <em>evolving</em> hand of signature moves rather than a fixed list you memorized.</li>
+  </ul>
+
+  <h2>Hope &amp; Fear, and Experiences</h2>
+  <p><strong>Hope is your currency</strong> (start with 2, max 6). Spend it to <strong>Help an Ally</strong> (+1d6 to their roll), to <strong>use an Experience</strong>, or to power class abilities. <strong>Fear is the GM's currency</strong> — it's how danger escalates. The two flow back and forth all game.</p>
+  <p><strong>Experiences</strong> are Daggerheart's version of skills/backgrounds — short phrases <em>you</em> write that capture who your character is: <em>"Reluctant ship captain," "Keeps secrets for a living," "Reads a room before they read me."</em> When one applies, spend <strong>1 Hope to add +2</strong>. You make <strong>two</strong> at creation. They're broad on purpose — they reward describing your character, not finding the right skill on a list.</p>
+
+  <h2>Last thing: concept first, class second</h2>
+  <p>Start with <em>who you are on the ship</em> — your relationship to danger, to other people, to the unknown — and pick the class that serves that person. (See <a href="#player-guide">Choosing Your Character</a> above for questions to chew on and class fits for this campaign.) Bring a concept, rough or finished, and we'll build the rest together at Session Zero.</p>
+
+  <footer>The Long Return — Player Handbook · Bring a concept to Session Zero; we'll build the rest together.</footer>
+</div>
+</body>
+</html>

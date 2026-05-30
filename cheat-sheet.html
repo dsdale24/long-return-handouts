@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>D&D → Daggerheart — Cheat Sheet</title>
+<style>
+  :root{
+    --bg:#f7f3ea; --ink:#22303a; --muted:#5d6b73;
+    --deep:#16374b; --deep2:#1f4e68; --amber:#b3702a;
+    --panel:#fffdf8; --rule:#e3dccb; --thead:#1f4e68;
+    --good:#2f6b46;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{
+      --bg:#0e161c; --ink:#e4dfd3; --muted:#9aa7ad;
+      --deep:#86c9e6; --deep2:#a6d6ee; --amber:#e2a857;
+      --panel:#16222b; --rule:#28363f; --thead:#16384c; --good:#6fbf8e;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+    font-size:18px;line-height:1.65}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px 64px}
+  header.masthead{background:linear-gradient(160deg,#0c1f2e 0%,#143a4f 55%,#1d5670 100%);
+    color:#f3efe6;padding:54px 22px 44px;text-align:center;border-bottom:3px solid var(--amber)}
+  .kicker{letter-spacing:.24em;text-transform:uppercase;font-size:.72rem;color:#d9b890;margin:0 0 .5em}
+  header.masthead h1{font-size:2rem;margin:.1em 0 .25em;font-weight:600}
+  header.masthead .sub{font-style:italic;color:#cfd8dc;margin:0;font-size:1.02rem}
+  .docnav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
+  .docnav a{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:.82rem;
+    letter-spacing:.04em;text-transform:uppercase;color:var(--deep2);text-decoration:none;
+    border:1px solid var(--rule);border-radius:999px;padding:6px 14px;background:var(--panel)}
+  .docnav a.active{background:var(--deep2);color:#f3efe6;border-color:var(--deep2)}
+  h2{color:var(--deep);font-size:1.42rem;margin:1.8em 0 .45em;padding-bottom:.16em;border-bottom:2px solid var(--rule)}
+  a{color:var(--amber)}
+  strong{font-weight:700}
+  .note{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--amber);
+    border-radius:10px;padding:14px 18px;color:var(--muted);font-size:.96rem;margin:1.2em 0}
+  .tablewrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:1.1em 0}
+  table{border-collapse:collapse;width:100%;font-size:.96rem;background:var(--panel);
+    border:1px solid var(--rule);border-radius:10px;overflow:hidden}
+  th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+  thead th{background:var(--thead);color:#f3efe6;font-family:system-ui,sans-serif;
+    font-size:.86rem;letter-spacing:.02em}
+  tbody tr:last-child td{border-bottom:none}
+  .card{background:var(--panel);border:1px solid var(--rule);border-left:4px solid var(--amber);
+    border-radius:10px;padding:6px 20px 16px;margin:1.2em 0}
+  ul{padding-left:1.2em} li{margin:.35em 0}
+  .outcomes{list-style:none;padding-left:0}
+  .outcomes li{margin:.6em 0;padding-left:1.1em;position:relative}
+  .outcomes li::before{content:"▸";position:absolute;left:0;color:var(--amber)}
+  .yes{color:var(--good);font-weight:700}
+  .no{color:var(--amber);font-weight:700}
+  .footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--rule);
+    color:var(--muted);font-size:.85rem;text-align:center}
+  @media (max-width:520px){body{font-size:17px}header.masthead h1{font-size:1.6rem}}
+  @media print{
+    header.masthead{background:none!important;color:#000;border-bottom:2px solid #000}
+    .kicker{color:#555}header.masthead .sub{color:#333}
+    body{font-size:11pt;background:#fff;color:#000}a{color:#000}
+    .docnav{display:none}.card,table,.note{break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker">The Long Return</p>
+  <h1>D&amp;D → Daggerheart</h1>
+  <p class="sub">A one-page cheat sheet — you already know how to play; here's only what's different.</p>
+</header>
+
+<div class="wrap">
+  <nav class="docnav">
+    <a href="player-guide.html">Player Guide</a>
+    <a class="active" href="cheat-sheet.html">D&amp;D → Daggerheart Cheat Sheet</a>
+  </nav>
+
+  <p class="note">Companion to the <a href="player-guide.html">Player Guide</a>. You don't need to memorize any of this — we'll walk through everything at Session Zero.</p>
+
+  <h2>The one mindset shift</h2>
+  <p>Daggerheart is <strong>narrative-first</strong>. There's <strong>no initiative order</strong> and no battle grid you're locked to. The "spotlight" passes around the table by what makes sense in the story — you describe what you do, you roll when the outcome's in doubt, and the GM takes over when things go wrong. Fewer rules between you and the fiction. Lean into <em>what your character does</em>, not <em>what's on your turn</em>.</p>
+
+  <h2>The quick translation</h2>
+  <div class="tablewrap">
+  <table>
+    <thead><tr><th>In D&amp;D…</th><th>In Daggerheart…</th></tr></thead>
+    <tbody>
+      <tr><td>Roll <strong>1d20</strong> + modifier vs DC</td><td>Roll <strong>2d12</strong> — a <strong>Hope die</strong> and a <strong>Fear die</strong> — + trait vs <strong>Difficulty</strong></td></tr>
+      <tr><td>Ability scores 8–20 → a derived modifier</td><td><strong>Six traits</strong>, each already a small modifier. Assign <strong>+2, +1, +1, 0, 0, −1</strong></td></tr>
+      <tr><td>Str / Dex / Con / Int / Wis / Cha</td><td><strong>Agility, Strength, Finesse, Instinct, Presence, Knowledge</strong> (no Constitution — durability is your class)</td></tr>
+      <tr><td>Advantage = roll 2d20, keep highest</td><td><strong>Advantage = +1d6</strong> to your total; <strong>disadvantage = −1d6</strong> (you add/subtract a d6, not reroll)</td></tr>
+      <tr><td><strong>AC</strong> — enemies must beat it</td><td><strong>Evasion</strong> — same idea, the number enemies must meet or beat</td></tr>
+      <tr><td>One big <strong>HP</strong> pool you subtract from</td><td>A few <strong>HP slots</strong> you <em>mark</em>, 1–3 per hit — plus a second <strong>Stress</strong> track</td></tr>
+      <tr><td>Death saving throws</td><td>A <strong>death move</strong> — you choose how falling plays out</td></tr>
+      <tr><td>A fixed <strong>spell list</strong> by class</td><td><strong>Domain cards</strong> you collect and swap — martial classes have them too</td></tr>
+      <tr><td>Skill proficiencies &amp; backgrounds</td><td><strong>Experiences</strong> — freeform phrases you spend Hope to use</td></tr>
+      <tr><td>Long / short rests</td><td><strong>Downtime moves</strong> at a rest (clear HP/Stress, prep, swap cards)</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <h2>Reading the dice (the fun part)</h2>
+  <p>Your total is <strong>both dice + trait + any modifiers</strong> vs the Difficulty. Then look at <strong>which die is higher</strong>:</p>
+  <div class="card">
+    <ul class="outcomes">
+      <li><span class="yes">Success with Hope</span> → <em>yes, and</em> — you succeed <strong>and you gain a Hope</strong> token.</li>
+      <li><span class="yes">Success with Fear</span> → <em>yes, but</em> — you succeed, but there's a cost, <strong>and the GM gains Fear</strong>.</li>
+      <li><span class="no">Failure with Hope</span> → <em>no, but</em> — it doesn't work, <strong>but you gain a Hope</strong>.</li>
+      <li><span class="no">Failure with Fear</span> → <em>no, and</em> — it doesn't work and it gets worse, <strong>and the GM gains Fear</strong>.</li>
+    </ul>
+    <p style="margin:.2em 0 0"><strong>Doubles = Critical Success:</strong> automatic success, gain a Hope, <em>and</em> clear a Stress. (Even a low pair crits.)</p>
+  </div>
+  <p>So every roll says two things at once: <em>did it work,</em> and <em>who gained momentum.</em> That back-and-forth is the engine of the game.</p>
+
+  <h2>How damage works (the biggest combat change)</h2>
+  <p>You don't subtract damage from a pool. Each character has three <strong>Damage Thresholds</strong> (Minor / Major / Severe). When you're hit, compare the <strong>total damage</strong> to your thresholds and <strong>mark HP slots</strong>:</p>
+  <div class="card">
+    <ul>
+      <li>Below <strong>Minor</strong> → mark <strong>0 HP</strong> · reach <strong>Minor</strong> → <strong>1 HP</strong> · reach <strong>Major</strong> → <strong>2 HP</strong> · reach <strong>Severe</strong> → <strong>3 HP</strong> &nbsp;<span style="color:var(--muted)">(<em>reach</em> = meet or exceed that threshold)</span></li>
+    </ul>
+    <p>So a big hit costs <em>more slots</em>, not more arithmetic — and you only have a handful of HP (class-dependent, up to 12). Mark your <strong>last HP</strong> and you make a <strong>death move</strong>.</p>
+    <ul>
+      <li><strong>Stress</strong> is a second track (6 slots): fear, exhaustion, strain. Abilities cost Stress to fuel, and some hits make you mark it. Out of Stress → <strong>Vulnerable</strong>; forced to mark Stress with none left → mark <strong>HP</strong> instead.</li>
+      <li><strong>Armor:</strong> mark an <strong>Armor Slot</strong> to knock a hit down one severity (Severe→Major→Minor→none).</li>
+    </ul>
+  </div>
+
+  <h2>Domains &amp; cards (replaces the spell list)</h2>
+  <p>Instead of a class spell list, there are <strong>nine Domains</strong> (Arcana, Blade, Bone, Codex, Grace, Midnight, Sage, Splendor, Valor). <strong>Your class draws from two of them.</strong></p>
+  <ul>
+    <li>You pick <strong>2 Domain cards</strong> at creation and gain more as you level.</li>
+    <li>Up to <strong>5 cards are "active"</strong> in your <strong>loadout</strong>; the rest sit in your <strong>vault</strong> (inactive). You <strong>swap freely at a rest</strong>.</li>
+    <li>Cards can be <strong>abilities</strong> (often non-magical), <strong>spells</strong>, or <strong>grimoires</strong> — so this isn't just a caster thing. A Warrior or Guardian builds a loadout too. Think of it as a small, curated, <em>evolving</em> hand of signature moves rather than a fixed list you memorized.</li>
+  </ul>
+
+  <h2>Hope &amp; Fear, and Experiences</h2>
+  <p><strong>Hope is your currency</strong> (start with 2, max 6). Spend it to <strong>Help an Ally</strong> (+1d6 to their roll), to <strong>use an Experience</strong>, or to power class abilities. <strong>Fear is the GM's currency</strong> — it's how danger escalates. The two flow back and forth all game.</p>
+  <p><strong>Experiences</strong> are Daggerheart's version of skills/backgrounds — short phrases <em>you</em> write that capture who your character is: <em>"Reluctant ship captain," "Keeps secrets for a living," "Reads a room before they read me."</em> When one applies, spend <strong>1 Hope to add +2</strong>. You make <strong>two</strong> at creation. They're broad on purpose — they reward describing your character, not finding the right skill on a list.</p>
+
+  <h2>Last thing: concept first, class second</h2>
+  <p>Start with <em>who you are on the ship</em> — your relationship to danger, to other people, to the unknown — and pick the class that serves that person. (The <a href="player-guide.html">Player Guide</a> has the questions to chew on and some class fits for this campaign.) Bring a concept, rough or finished, and we'll build the rest together at Session Zero.</p>
+
+  <div class="footer">The Long Return — D&amp;D → Daggerheart Cheat Sheet · Companion to the Player Guide.</div>
+</div>
+</body>
+</html>
